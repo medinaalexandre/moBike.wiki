@@ -12,3 +12,6 @@ Delegue a entrega que você criou para algum ciclista online.
 
 ## 3. Tarefa 3
 Entre no modo ciclista, e com o ciclista que você criou a entrega, complete a entrega.
+
+## Questionário
+Após realizar as tarefas, responda o questionário com algumas perguntas sobre sua experiência de uso do sistema. [Clique aqui](https://docs.google.com/forms/d/e/1FAIpQLScvNg32kkMx0pXdFiglrvAxTRf5QlVVOZVaNIdBBXWan-VHuA/viewform?c=0&w=1)
